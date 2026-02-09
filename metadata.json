@@ -1,0 +1,8 @@
+{
+  "name": "Luna - Baby Tracker & Diary",
+  "description": "A soft, emotional, and intelligent diary for parents to track their baby's growth, health, and memories.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
